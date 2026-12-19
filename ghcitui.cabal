@@ -75,10 +75,10 @@ library
                         , errors >= 2.2 && < 2.4
                         -- Needed to limit ghcid compat.
                         , extra >= 1.7.14 && < 1.9
-                        , ghcid >= 0.8.8 && < 0.9
+                        , ghcid >= 0.8.8 && < 1.1
                         , regex-base ^>= 0.94.0.2
                         , regex-tdfa >= 1.3.2 && < 1.4
-                        , string-interpolate >= 0.3.2.1 && < 0.4
+                        , string-interpolate >= 0.3.2.1 && < 1.1
                         -- Pinned to less than 2.1.2, because it breaks
                         -- with FSNotify.
                         , text >= 2.0 && < 2.3
@@ -111,17 +111,17 @@ library
 library ghcitui-brick
     hs-source-dirs:     lib/ghcitui-brick
     build-depends:      base >= 4.16 && < 5
-                        , brick >= 2.2 && < 2.10
+                        , brick >= 2.2 && < 3.2
                         , containers
                         , errors
                         , file-embed ^>= 0.0.15
                         , ghcitui
-                        , microlens >= 0.4.0.1 && < 0.5
+                        , microlens >= 0.4.0.1 && < 0.6
                         , microlens-th ^>= 0.4
                         , text
                         , text-zipper ^>= 0.13
                         , vector >= 0.10 && < 0.14
-                        , vty >= 5.38 && < 6.5
+                        , vty >= 5.38 && < 6.8
                         , word-wrap ^>= 0.5
     exposed-modules:    Ghcitui.Brick
     other-modules:      Ghcitui.Brick.AppConfig
